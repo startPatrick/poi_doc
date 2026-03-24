@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-03-24T16:06:34",
+  "projectRoot": "E:/private/doc",
+  "scanPhase": "C",
+  "totalFiles": 18,
+  "scannedFiles": 8,
+  "coveragePercent": 44.4,
+  "truncated": false,
+  "ignoredPatterns": [
+    "target/**",
+    ".idea/**",
+    ".vscode/**",
+    "*.iml",
+    "*.iws",
+    "*.ipr",
+    ".mvn/wrapper/maven-wrapper.jar"
+  ],
+  "modules": [
+    {
+      "path": "src/main/java/com/example/doc",
+      "name": "doc",
+      "type": "java-spring-boot",
+      "entryFile": "DocApplication.java",
+      "testFile": "DocApplicationTests.java",
+      "configFiles": ["pom.xml", "application.properties"],
+      "coverage": "complete",
+      "gaps": ["No REST controllers", "No business logic", "No data models"]
+    }
+  ],
+  "gaps": [
+    {
+      "category": "接口层",
+      "items": ["缺少 REST Controller", "缺少 API 路由定义"],
+      "priority": "high"
+    },
+    {
+      "category": "业务逻辑",
+      "items": ["缺少文档处理服务类", "缺少 POI 实际调用代码"],
+      "priority": "high"
+    },
+    {
+      "category": "测试",
+      "items": ["缺少业务层单元测试", "缺少 POI 操作测试"],
+      "priority": "medium"
+    },
+    {
+      "category": "数据模型",
+      "items": ["缺少实体类", "缺少数据库配置"],
+      "priority": "low"
+    }
+  ],
+  "nextSteps": [
+    "添加 REST Controller 层",
+    "实现 Word 文档处理服务",
+    "增加单元测试覆盖率",
+    "如需持久化，添加数据库支持"
+  ]
+}
